@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-29T18:05:00Z",
+  "duas": [
+    {
+      "id": "dua_kumayl",
+      "numberLabel": "١",
+      "titleAr": "دعاء كميل",
+      "subtitleAr": "دعاء كميل بن زياد النخعي — مروي عن أمير المؤمنين (ع)",
+      "occasionAr": "ليلة الجمعة وليلة النصف من شعبان",
+      "recitations": [
+        {
+          "id": "kumayl_fatlawi",
+          "numberLabel": "١",
+          "titleAr": "دعاء كميل بصوت أحمد الفتلاوي",
+          "reciterAr": "بصوت القارئ أحمد الفتلاوي",
+          "subtitleAr": "قراءة متزامنة كلمة بكلمة مع الصوت",
+          "durationLabel": "24:38",
+          "sizeLabel": "13 MB",
+          "audioUrl": "https://raw.githubusercontent.com/tara44x-code/bousala/main/audio/dua_kumayl_fatlawi.m4a",
+          "syncUrl": "https://raw.githubusercontent.com/tara44x-code/bousala/main/sync/dua_kumayl_fatlawi.json",
+          "bundledSyncAsset": "dua_kumayl_fatlawi_sync.json"
+        },
+        {
+          "id": "kumayl_shibr",
+          "numberLabel": "٢",
+          "titleAr": "دعاء كميل بصوت الشيخ شبر معلة",
+          "reciterAr": "بصوت الشيخ شبر معلة",
+          "subtitleAr": "قراءة متزامنة كلمة بكلمة مع الصوت",
+          "durationLabel": "28:35",
+          "sizeLabel": "16 MB",
+          "audioUrl": "https://raw.githubusercontent.com/tara44x-code/bousala/main/audio/dua_kumayl_shibr.m4a",
+          "syncUrl": "https://raw.githubusercontent.com/tara44x-code/bousala/main/sync/dua_kumayl_shibr.json",
+          "bundledSyncAsset": "dua_kumayl_shibr_sync.json"
+        }
+      ]
+    },
+    {
+      "id": "dua_sabah",
+      "numberLabel": "٢",
+      "titleAr": "دعاء الصباح",
+      "subtitleAr": "دعاء الصباح المبارك — مروي عن أمير المؤمنين الإمام علي (ع)",
+      "occasionAr": "بعد صلاة الصبح في كل يوم",
+      "recitations": [
+        {
+          "id": "sabah_fatlawi",
+          "numberLabel": "١",
+          "titleAr": "دعاء الصباح بصوت أحمد الفتلاوي",
+          "reciterAr": "بصوت القارئ أحمد الفتلاوي",
+          "subtitleAr": "قراءة متزامنة كلمة بكلمة مع الصوت",
+          "durationLabel": "12:18",
+          "sizeLabel": "6.5 MB",
+          "audioUrl": "https://raw.githubusercontent.com/tara44x-code/bousala/main/audio/dua_sabah_fatlawi.m4a",
+          "syncUrl": "https://raw.githubusercontent.com/tara44x-code/bousala/main/sync/dua_sabah_fatlawi.json",
+          "bundledSyncAsset": "dua_sabah_fatlawi_sync.json"
+        },
+        {
+          "id": "sabah_maliki",
+          "numberLabel": "٢",
+          "titleAr": "دعاء الصباح بصوت الشيخ فاضل المالكي",
+          "reciterAr": "بصوت الشيخ فاضل المالكي",
+          "subtitleAr": "قراءة متزامنة كلمة بكلمة مع الصوت",
+          "durationLabel": "10:21",
+          "sizeLabel": "5.5 MB",
+          "audioUrl": "https://raw.githubusercontent.com/tara44x-code/bousala/main/audio/dua_sabah_maliki.m4a",
+          "syncUrl": "https://raw.githubusercontent.com/tara44x-code/bousala/main/sync/dua_sabah_maliki.json",
+          "bundledSyncAsset": "dua_sabah_maliki_sync.json"
+        }
+      ]
+    }
+  ]
+}
