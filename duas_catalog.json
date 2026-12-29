@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T18:05:00Z",
+  "updatedAt": "2026-12-29T19:03:30Z",
   "duas": [
     {
       "id": "dua_kumayl",
@@ -65,6 +65,27 @@
           "audioUrl": "https://raw.githubusercontent.com/tara44x-code/bousala/main/audio/dua_sabah_maliki.m4a",
           "syncUrl": "https://raw.githubusercontent.com/tara44x-code/bousala/main/sync/dua_sabah_maliki.json",
           "bundledSyncAsset": "dua_sabah_maliki_sync.json"
+        }
+      ]
+    },
+    {
+      "id": "dua_iftitah",
+      "numberLabel": "٣",
+      "titleAr": "دعاء الافتتاح",
+      "subtitleAr": "دعاء الافتتاح المبارك — مروي عن الإمام المهدي (عج)",
+      "occasionAr": "ليالي شهر رمضان المبارك",
+      "recitations": [
+        {
+          "id": "iftitah_fatlawi",
+          "numberLabel": "١",
+          "titleAr": "دعاء الافتتاح بصوت أحمد الفتلاوي",
+          "reciterAr": "بصوت القارئ أحمد الفتلاوي",
+          "subtitleAr": "قراءة متزامنة كلمة بكلمة مع الصوت",
+          "durationLabel": "21:46",
+          "sizeLabel": "12 MB",
+          "audioUrl": "https://raw.githubusercontent.com/tara44x-code/bousala/main/audio/dua_iftitah_fatlawi.m4a",
+          "syncUrl": "https://raw.githubusercontent.com/tara44x-code/bousala/main/sync/dua_iftitah_fatlawi.json",
+          "bundledSyncAsset": ""
         }
       ]
     }
