@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T19:03:30Z",
+  "updatedAt": "2026-12-31T07:00:00Z",
   "duas": [
     {
       "id": "dua_kumayl",
@@ -88,6 +88,110 @@
           "bundledSyncAsset": ""
         }
       ]
+    },
+    {
+      "id": "dua_ahd",
+      "numberLabel": "٤",
+      "titleAr": "دعاء العهد",
+      "subtitleAr": "دعاء العهد المبارك — مروي عن الإمام جعفر الصادق (ع)",
+      "occasionAr": "بعد صلاة الصبح في كل يوم",
+      "recitations": [
+        {
+          "id": "ahd_fatlawi",
+          "numberLabel": "١",
+          "titleAr": "دعاء العهد بصوت أحمد الفتلاوي",
+          "reciterAr": "بصوت القارئ أحمد الفتلاوي",
+          "subtitleAr": "قراءة متزامنة كلمة بكلمة مع الصوت",
+          "durationLabel": "11:09",
+          "sizeLabel": "6 MB",
+          "audioUrl": "https://raw.githubusercontent.com/tara44x-code/bousala/main/audio/dua_ahd_fatlawi.m4a",
+          "syncUrl": "https://raw.githubusercontent.com/tara44x-code/bousala/main/sync/dua_ahd_fatlawi.json",
+          "bundledSyncAsset": ""
+        }
+      ],
+      "scene": {
+        "image": "https://raw.githubusercontent.com/tara44x-code/bousala/main/images/dua_ahd_bg.webp",
+        "bundledImage": "dua_ahd_bg.webp",
+        "width": 852,
+        "height": 1846,
+        "textTop": 0.275,
+        "textBottom": 0.585,
+        "moon": [
+          567,
+          205,
+          72
+        ],
+        "lights": [
+          [
+            439,
+            1187,
+            26
+          ],
+          [
+            713,
+            1120,
+            30
+          ],
+          [
+            486,
+            1667,
+            24
+          ],
+          [
+            718,
+            1676,
+            24
+          ],
+          [
+            599,
+            1671,
+            40
+          ],
+          [
+            577,
+            1616,
+            34
+          ]
+        ],
+        "flag": [
+          447,
+          1196,
+          562,
+          1282
+        ],
+        "sway": [
+          [
+            150,
+            170,
+            330,
+            330,
+            7
+          ],
+          [
+            60,
+            520,
+            210,
+            190,
+            8
+          ],
+          [
+            130,
+            1600,
+            330,
+            330,
+            5
+          ],
+          [
+            330,
+            1740,
+            190,
+            170,
+            4
+          ]
+        ],
+        "floorTop": 1762,
+        "petals": 12
+      }
     }
   ]
 }
