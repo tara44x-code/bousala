@@ -1,9 +1,10 @@
 {
-  "versionCode": 25,
-  "versionName": "8.9.0",
-  "title": "أدعية بشاشات متحركة ووردة البوصلات (الإصدار 8.9.0)!",
-  "apkUrl": "https://raw.githubusercontent.com/tara44x-code/bousala/main/releases/Bousala-v8.9.apk",
+  "versionCode": 26,
+  "versionName": "8.9.1",
+  "title": "ترتيب القبلة وأدعية بشاشات متحركة (الإصدار 8.9.1)!",
+  "apkUrl": "https://raw.githubusercontent.com/tara44x-code/bousala/main/releases/Bousala-v8.9.1.apk",
   "changelog": [
+    "اتجاه القبلة صار في الصفحة الرئيسية فقط، وصفحة الأذان والمواقيت أرتب",
     "شاشات متحركة جديدة لدعاء كميل والصباح والافتتاح، موبايل 9:16 وعريضة 16:9 لكل قارئ",
     "السطر الجديد يتفتح بلمعة ذهبية عندما يصل إليه القارئ",
     "زر بوصلة صغير في الرئيسية تتفتح منه البوصلات الثمانية كالوردة",
